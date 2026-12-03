@@ -3,6 +3,7 @@
 ## Led
 
 - lalin 1 ruas [link](https://wokwi.com/projects/480754117478134785)
+- video tutorial lalin 1 ruas [link](https://youtu.be/pwlLfKMHjEg?si=ZAfozP9Xr0zU98v0)
 - lalin 2 ruas [link](https://wokwi.com/projects/480755483809617921)
 - lalin 3 ruas [link](https://wokwi.com/projects/480755696987271169)
 - lalin 4 ruas [link](https://wokwi.com/projects/480757296148839425)
