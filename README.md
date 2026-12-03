@@ -11,10 +11,10 @@
 - lalin 3 ruas [link](https://wokwi.com/projects/480755696987271169)
 ### Lalin 4 ruas
 - lalin 4 ruas [link](https://wokwi.com/projects/480757296148839425)
+### RGB
+- Led RGB [link](https://wokwi.com/projects/482350212272001025)
 
 ## Lcd
 - lcd [link](https://wokwi.com/projects/480810180973743105)
 - video tutorial lcd [link](https://youtu.be/SKHudUCqN_I?si=IHJHMROSKgQQ1wLt)
 - video tutorial running text [link](https://youtu.be/C3zkYUaedsY?si=sNSDdh0BigmDJ-uQ)
-
-
