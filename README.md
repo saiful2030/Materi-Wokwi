@@ -14,5 +14,6 @@
 
 ## Lcd
 - lcd [link](https://wokwi.com/projects/480810180973743105)
+- video tutorial lcd [link](https://youtu.be/SKHudUCqN_I?si=IHJHMROSKgQQ1wLt)
 - Runing Text [link]()
 
